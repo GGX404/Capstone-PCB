@@ -6,3 +6,7 @@
 
 Currently almost near the "prototype" stage
 
+<h2>Update: December 5th, 2026</h2>
+<img width="786" height="505" alt="image" src="https://github.com/user-attachments/assets/43bbea36-521e-49e1-a723-2ee73d44556b" />
+
+Got a basic 3d model (without lid)
