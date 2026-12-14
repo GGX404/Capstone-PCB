@@ -69,7 +69,13 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -206,7 +212,13 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.25,
+        0.38,
+        0.51,
+        0.64
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +245,12 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -510,11 +527,21 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.64,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
       }
     ],
     "meta": {
@@ -665,7 +692,7 @@
         "uuid": "81dac5a8-405b-4bc3-a944-cee34321f91e"
       }
     ],
-    "used_designators": "#PWR1-30,10K1,10k2,10mOhm1,16.9k1,2.2uH1-2,4.3K1,C1-11,CN1,D1-2,Display1,L1,Motor1,Q1-2,R1-3,SW1-3,U1-2",
+    "used_designators": "#PWR1-30,10K1,10k2,10mOhm1,16.9k1,2.2uH1-2,220uF1,4.3K1,470uF1,C1-11,CN1,D1-2,Display1,L1,Motor1,Q1-2,R1-3,SW1-3,U1-3",
     "variants": []
   },
   "sheets": [
